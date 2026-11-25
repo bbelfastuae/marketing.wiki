@@ -24,9 +24,9 @@
 <p><strong>4. Can I request a sample before placing a bulk order?</strong></p>
 <p>Yes, reputable corporate gift suppliers in Dubai provide physical or&nbsp;<a href="https://belfast-uae.com/" target="_blank"><strong>promotional gifts dubai</strong></a> digital mockups so you can verify product quality and logo placement before final production.</p>
 <p><strong>Follow Us On More Links:-</strong></p>
-<p><strong>Follow Us On Facebook:-</strong> <a href="https://www.facebook.com/thebignightdxb">https://www.facebook.com/thebignightdxb</a></p>
-<p><strong>Follow Us On Instagram:-</strong> <a href="https://www.instagram.com/thebignightdxb/">https://www.instagram.com/thebignightdxb/</a></p>
-<p><strong>Follow Us On YouTube:-</strong> <a href="https://www.youtube.com/@thebignightdxb">https://www.youtube.com/@thebignightdxb</a></p>
-<p><strong>Phone:</strong> +971 58 541 5460</p>
-<p><strong>Email:</strong> kunal@thebignight.net</p>
-<p><strong>Address:</strong> Office 902, Jumeirah Bay X3, JLT, Dubai, UAE</p>
+<p><strong>Follow Us On Facebook:-</strong> <a href="https://www.facebook.com/belfasttradingllc/">https://www.facebook.com/belfasttradingllc/</a></p>
+<p><strong>Follow Us On Instagram:-</strong> <a href="https://www.instagram.com/belfasttrading/">https://www.instagram.com/belfasttrading/</a></p>
+<p><strong>Follow Us On YouTube:-</strong> <a href="https://www.linkedin.com/company/belfast-trading-uae/">https://www.linkedin.com/company/belfast-trading-uae/</a></p>
+<p><strong>Phone:</strong> +971 55-8856983 | +971 4 221 9455</p>
+<p><strong>Email:</strong> contact@belfast-uae.com</p>
+<p><strong>Address:</strong> 208, Brashy Bldg, Service Lane from Onpassive Metro Station (Landside) Bus Stop, Sheikh Zayed Road, Dubai, UAE</p>
